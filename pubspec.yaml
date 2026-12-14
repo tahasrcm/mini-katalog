@@ -1,0 +1,22 @@
+name: mini_katalog
+description: "Flutter ile geliştirilmiş Mini Katalog uygulaması (ürün listesi, detay ve sepet simülasyonu)."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.5.0
+
+# Yönerge gereği ekstra paket kullanılmaz: yalnızca Flutter SDK ve material.dart
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/data/

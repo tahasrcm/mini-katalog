@@ -1,0 +1,13 @@
+# Dart analiz ayarları.
+# Not: Yönerge gereği ekstra paket (flutter_lints dahil) kullanılmadığı için
+# varsayılan analiz kuralları geçerlidir.
+analyzer:
+  errors:
+    # Flutter 3.47+ sürümlerinde material.dart yerine material_ui paketi önerilmektedir.
+    # Eğitim yönergesi material.dart kullanımını şart koştuğu için bu bilgi uyarısı gizlenir.
+    deprecated_member_use: ignore
+  exclude:
+    - build/**
+    - android/**
+    - ios/**
+    - web/**
