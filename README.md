@@ -31,8 +31,8 @@ Flutter ile geliştirilmiş basit bir ürün kataloğu uygulaması. Ürünler ı
    ```
 2. Repoyu indirin ve proje klasörüne girin:
    ```bash
-   git clone <REPO_URL>
-   cd <REPO_KLASORU>
+   git clone https://github.com/tahasrcm/mini-katalog.git
+   cd mini-katalog
    ```
 3. Bağımlılıkları yükleyin:
    ```bash
